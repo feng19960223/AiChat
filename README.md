@@ -132,3 +132,7 @@ gradlew.bat :app:assembleDebug
 - `markwon`：Markwon 4.6.2 源码。流式刷新、代码块、公式绘制等处有本地修改
 
 Markwon 原项目使用 Apache License 2.0。
+
+## 界面
+
+![聊天界面](img/screen.jpg)
