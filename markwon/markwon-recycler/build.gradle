@@ -1,0 +1,22 @@
+plugins {
+    id 'com.android.library'
+}
+
+android {
+    namespace 'io.noties.markwon.recycler'
+    compileSdk 34
+
+    defaultConfig {
+        minSdk 16
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+}
+
+dependencies {
+    api project(':markwon-core')
+    api 'androidx.recyclerview:recyclerview:1.2.1'
+}

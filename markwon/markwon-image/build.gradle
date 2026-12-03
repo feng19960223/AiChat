@@ -1,0 +1,24 @@
+plugins {
+    id 'com.android.library'
+}
+
+android {
+    namespace 'io.noties.markwon.image'
+    compileSdk 34
+
+    defaultConfig {
+        minSdk 16
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+}
+
+dependencies {
+    api project(':markwon-core')
+    compileOnly 'pl.droidsonroids.gif:android-gif-drawable:1.2.15'
+    compileOnly 'com.caverock:androidsvg:1.4'
+    compileOnly 'com.squareup.okhttp3:okhttp:3.14.9'
+}

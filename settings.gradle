@@ -1,0 +1,49 @@
+pluginManagement {
+    repositories {
+        google {
+            content {
+                includeGroupByRegex("com\\.android.*")
+                includeGroupByRegex("com\\.google.*")
+                includeGroupByRegex("androidx.*")
+            }
+        }
+        google()
+        mavenCentral()
+        gradlePluginPortal()
+
+        maven { url "https://jitpack.io" }
+    }
+}
+dependencyResolutionManagement {
+    repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)
+    repositories {
+        google()
+        mavenCentral()
+        maven { url "https://jitpack.io" }
+    }
+}
+
+rootProject.name = "AiStreamOutDemo"
+include ':app'
+
+// Markwon 4.6.2 源码，https://github.com/noties/Markwon/tree/v4.6.2
+[
+        'markwon-core',
+        'markwon-editor',
+        'markwon-ext-latex',
+        'markwon-ext-strikethrough',
+        'markwon-ext-tables',
+        'markwon-ext-tasklist',
+        'markwon-html',
+        'markwon-image',
+        'markwon-image-glide',
+        'markwon-inline-parser',
+        'markwon-linkify',
+        'markwon-recycler',
+        'markwon-recycler-table',
+        'markwon-simple-ext',
+        'markwon-syntax-highlight'
+].each { name ->
+    include ":$name"
+    project(":$name").projectDir = new File(settingsDir, "markwon/$name")
+}

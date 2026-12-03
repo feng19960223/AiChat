@@ -1,0 +1,24 @@
+plugins {
+    id 'com.android.library'
+}
+
+android {
+    namespace 'io.noties.markwon'
+    compileSdk 34
+
+    defaultConfig {
+        minSdk 16
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+}
+
+dependencies {
+    api 'androidx.annotation:annotation:1.1.0'
+    api 'com.atlassian.commonmark:commonmark:0.13.0'
+    compileOnly 'androidx.core:core:1.8.0'
+    compileOnly 'androidx.appcompat:appcompat:1.5.0'
+}

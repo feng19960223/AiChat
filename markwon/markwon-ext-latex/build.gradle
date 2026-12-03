@@ -1,0 +1,23 @@
+plugins {
+    id 'com.android.library'
+}
+
+android {
+    namespace 'io.noties.markwon.ext.latex'
+    compileSdk 34
+
+    defaultConfig {
+        minSdk 16
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+}
+
+dependencies {
+    api project(':markwon-core')
+    api project(':markwon-inline-parser')
+    api 'ru.noties:jlatexmath-android:0.2.0'
+}

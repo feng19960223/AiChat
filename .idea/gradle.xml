@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="GradleMigrationSettings" migrationVersion="1" />
+  <component name="GradleSettings">
+    <option name="linkedExternalProjectsSettings">
+      <GradleProjectSettings>
+        <option name="externalProjectPath" value="$PROJECT_DIR$" />
+        <option name="gradleJvm" value="jbr-17" />
+        <option name="modules">
+          <set>
+            <option value="$PROJECT_DIR$" />
+            <option value="$PROJECT_DIR$/app" />
+            <option value="$PROJECT_DIR$/markwon/markwon-core" />
+            <option value="$PROJECT_DIR$/markwon/markwon-editor" />
+            <option value="$PROJECT_DIR$/markwon/markwon-ext-latex" />
+            <option value="$PROJECT_DIR$/markwon/markwon-ext-strikethrough" />
+            <option value="$PROJECT_DIR$/markwon/markwon-ext-tables" />
+            <option value="$PROJECT_DIR$/markwon/markwon-ext-tasklist" />
+            <option value="$PROJECT_DIR$/markwon/markwon-html" />
+            <option value="$PROJECT_DIR$/markwon/markwon-image" />
+            <option value="$PROJECT_DIR$/markwon/markwon-image-glide" />
+            <option value="$PROJECT_DIR$/markwon/markwon-inline-parser" />
+            <option value="$PROJECT_DIR$/markwon/markwon-linkify" />
+            <option value="$PROJECT_DIR$/markwon/markwon-recycler" />
+            <option value="$PROJECT_DIR$/markwon/markwon-recycler-table" />
+            <option value="$PROJECT_DIR$/markwon/markwon-simple-ext" />
+            <option value="$PROJECT_DIR$/markwon/markwon-syntax-highlight" />
+          </set>
+        </option>
+        <option name="resolveExternalAnnotations" value="false" />
+      </GradleProjectSettings>
+    </option>
+  </component>
+</project>
