@@ -9,6 +9,7 @@
         android:id="@+id/recyclerView"
         android:layout_width="0dp"
         android:layout_height="0dp"
+        android:layout_marginTop="40dp"
         app:layout_constraintBottom_toTopOf="@id/input_et"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
@@ -32,7 +33,7 @@
         android:paddingBottom="13dp"
         android:textColor="#333"
         android:textColorHint="@color/ai_b5b5b5"
-        android:textSize="15dp"
+        android:textSize="15sp"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toStartOf="@id/send_tv"
         app:layout_constraintStart_toStartOf="parent" />
@@ -50,7 +51,7 @@
         android:paddingBottom="5dp"
         android:text="发送"
         android:textColor="#fff"
-        android:textSize="16dp"
+        android:textSize="16sp"
         app:layout_constraintBottom_toBottomOf="@id/input_et"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintTop_toTopOf="@id/input_et" />
